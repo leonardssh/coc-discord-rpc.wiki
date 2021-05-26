@@ -12,7 +12,12 @@
 ```
 
 ## 🤖 Commands
+To use the extension commands, you need to use:
+```vim
+:CocCommand <command>
+```
 
+### Available Commands:
 | Command          | Description                           |
 | ---------------- | ------------------------------------- |
 | `rpc.disconnect` | Disconnects you from Discord Gateway  |
