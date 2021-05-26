@@ -1,5 +1,5 @@
 ## [Install](https://github.com/LeonardSSH/coc-discord-rpc/wiki/install)
-* [Prerequisites](https://github.com/LeonardSSH/coc-discord-rpc/wiki/install#-installation)
+* [Prerequisites](https://github.com/LeonardSSH/coc-discord-rpc/wiki/install#prerequisites)
 * [Extension Commands](https://github.com/LeonardSSH/coc-discord-rpc/wiki/install#-commands)
 
 ## [Using the configuration file](https://github.com/LeonardSSH/coc-discord-rpc/wiki/Using-the-configuration-file)
