@@ -12,7 +12,7 @@ To open the configuration file, use:
 
 | Config (available options) | Description | Default |
 | --- | --- | --- |
-| `rpc.id` | Application ID. Change only if you known exactly what you're doing | `768090036633206815` |
+| `rpc.clientId` | Application ClientId. Change only if you known exactly what you're doing | `768090036633206815` |
 | `rpc.enabled` | Controls if the Discord Presence should show across all workspaces | `true` |
 | `rpc.ignoreWorkspaces` | List of patterns to match workspace names that should prevent the extension from starting | `[]` |
 | `rpc.workspaceElapsedTime` | Controls if the RPC should display elapsed time for a workspace or a single file | `false` |
@@ -32,7 +32,11 @@ To open the configuration file, use:
 | [`rpc.problemsText`](#rpcproblemstext) | Custom string of the text displaying the amount of problems in your workspace | `- {count} problems found` |
 | [`rpc.workspaceText`](#rpcworkspacetext) | Custom string for the state section of the rich presence when a workspace is found | `{workspace}` |
 | [`rpc.lowerDetailsNotFound`](#rpclowerdetailsnotfound) | Custom string for the state section of the rich presence when no workspace is found | `No workspace.` |
-
+| `rpc.suppressNotifications` | Controls if info/warn/error messages are shown to the user | `true` |
+| `rpc.buttonEnabled` | Enable a button on your presence with a link to the Git repository you're working in | `true` |
+| `rpc.buttonActiveLabel` | The label to show on the button when the file you are currently editing is located in a Git repository. Set to `null` to disable | `View Repository` |
+| `rpc.buttonInactiveLabel` | The label to show on the button when you are not editing a file in a Git repository. Set to `null` to disable. | `null` |
+| `rpc.buttonInactiveUrl` | The URL of the button when you are not editing a file in a Git repository. Set to `null` to disable. | `null` |
 
 ### Available Options:
 
