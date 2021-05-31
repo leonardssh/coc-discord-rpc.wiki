@@ -30,7 +30,6 @@ To open the configuration file, use:
 | [`rpc.smallImage`](#rpcsmallimage) | Custom string for the smallImageText section of the rich presence | `{appname} v${appversion}` |
 | `rpc.showProblems` | Controls if the RPC should show the count of problems (warnings, errors) present in your workspace | `true` |
 | [`rpc.problemsText`](#rpcproblemstext) | Custom string of the text displaying the amount of problems in your workspace | `- {count} problems found` |
-| [`rpc.workspaceText`](#rpcworkspacetext) | Custom string for the state section of the rich presence when a workspace is found | `{workspace}` |
 | [`rpc.lowerDetailsNotFound`](#rpclowerdetailsnotfound) | Custom string for the state section of the rich presence when no workspace is found | `No workspace.` |
 | `rpc.suppressNotifications` | Controls if info/warn/error messages are shown to the user | `true` |
 | `rpc.buttonEnabled` | Enable a button on your presence with a link to the Git repository you're working in | `true` |
@@ -93,11 +92,6 @@ To open the configuration file, use:
 
 #### **rpc.problemsText**
 -   `{count}` will be replaced by the respective amount of problems.
-
-#### **rpc.workspaceText**
--   `{null}` will be replaced with an empty space
--   `{currentline}` will get replaced with the current line number
--   `{totallines}` will get replaced with the total line number
 
 #### **rpc.lowerDetailsNotFound**
 -   `{null}` will be replaced with an empty space
