@@ -27,7 +27,7 @@ To open the configuration file, use:
 | [`rpc.lowerDetailsViewing`](#rpclowerdetailsviewing) | Custom string for the state section of the rich presence when viewing | `Viewing {file_name}` |
 | [`rpc.largeImage`](#rpclargeimage) | Custom string for the `largeImageText` section of the rich presence | `Editing a {LANG} file` |
 | `rpc.largeImageIdle` | Custom string for the largeImageText section of the rich presence when idling | `Idling` |
-| [`rpc.smallImage`](#rpcsmallimage) | Custom string for the smallImageText section of the rich presence | `{appname} v${appversion}` |
+| [`rpc.smallImage`](#rpcsmallimage) | Custom string for the smallImageText section of the rich presence | `{app_name} v${app_version}` |
 | `rpc.showProblems` | Controls if the RPC should show the count of problems (warnings, errors) present in your workspace | `true` |
 | [`rpc.problemsText`](#rpcproblemstext) | Custom string of the text displaying the amount of problems in your workspace | `- {count} problems found` |
 | [`rpc.lowerDetailsNotFound`](#rpclowerdetailsnotfound) | Custom string for the state section of the rich presence when no workspace is found | `No workspace.` |
@@ -87,8 +87,8 @@ To open the configuration file, use:
 -   `{LANG}` will be replaced with the uppercased language ID.
 
 #### **rpc.smallImage**
--   `{appname}` will get replaced with NeoVim text.
--   `{appversion}` will be replaced with the installed version of NeoVim.
+-   `{app_name}` will get replaced with NeoVim text.
+-   `{app_version}` will be replaced with the installed version of NeoVim.
 
 #### **rpc.problemsText**
 -   `{count}` will be replaced by the respective amount of problems.
