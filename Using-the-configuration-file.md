@@ -40,7 +40,7 @@ To open the configuration file, use:
 ### Available Options:
 
 #### **rpc.detailsEditing**
--   `{null}` will be replaced with an empty space
+-   `{empty}` will be replaced with an empty space
 -   `{file_name}` will be replaced with the current file name
 -   `{workspace_folder}` will be replaced with the current workspace name, if any
 -   `{current_column}` will get replaced with the current column of the current line
@@ -49,10 +49,10 @@ To open the configuration file, use:
 -   `{problems}` will be replaced with the count of problems (warnings, errors) present in your workspace.
 
 #### **rpc.detailsIdle**
--   `{null}` will be replaced with an empty space.
+-   `{empty}` will be replaced with an empty space.
 
 #### **rpc.detailsViewing**
--   `{null}` will be replaced with an empty space
+-   `{nemptyull}` will be replaced with an empty space
 -   `{file_name}` will be replaced with the current file name
 -   `{workspace_folder}` will be replaced with the current workspace name, if any
 -   `{current_column}` will get replaced with the current column of the current line
@@ -61,7 +61,7 @@ To open the configuration file, use:
 -   `{problems}` will be replaced with the count of problems (warnings, errors) present in your workspace
 
 #### **rpc.lowerDetailsEditing**
--   `{null}` will be replaced with an empty space
+-   `{empty}` will be replaced with an empty space
 -   `{file_name}` will be replaced with the current file name
 -   `{workspace_folder}` will be replaced with the current workspace name, if any
 -   `{current_column}` will get replaced with the current column of the current line
@@ -70,10 +70,10 @@ To open the configuration file, use:
 -   `{problems}` will be replaced with the count of problems (warnings, errors) present in your workspace.
 
 #### **rpc.lowerDetailsIdle**
--   `{null}` will be replaced with an empty space.
+-   `{empty}` will be replaced with an empty space.
 
 #### **rpc.lowerDetailsViewing**
--   `{null}` will be replaced with an empty space
+-   `{empty}` will be replaced with an empty space
 -   `{file_name}` will be replaced with the current file name
 -   `{workspace_folder}` will be replaced with the current workspace name, if any
 -   `{current_column}` will get replaced with the current column of the current line
@@ -94,6 +94,6 @@ To open the configuration file, use:
 -   `{count}` will be replaced by the respective amount of problems.
 
 #### **rpc.lowerDetailsNotFound**
--   `{null}` will be replaced with an empty space
+-   `{empty}` will be replaced with an empty space
 -   `{current_line}` will get replaced with the current line number
 -   `{total_lines}` will get replaced with the total line number
