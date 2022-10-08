@@ -30,6 +30,7 @@ To open the configuration file, use:
 | `rpc.showProblems` | Controls if the RPC should show the count of problems (warnings, errors) present in your workspace | `true` |
 | [`rpc.problemsText`](#rpcproblemstext) | Custom string of the text displaying the amount of problems in your workspace | `- {count} problems found` |
 | [`rpc.lowerDetailsNotFound`](#rpclowerdetailsnotfound) | Custom string for the state section of the rich presence when no workspace is found | `No workspace.` |
+| `rpc.useCWDAsFallback` | Controls if the we should use the current working directory as a fallback if no workspace is found. | `false` |
 | `rpc.suppressNotifications` | Controls if info/warn/error messages are shown to the user | `true` |
 | `rpc.buttonEnabled` | Enable a button on your presence with a link to the Git repository you're working in | `true` |
 | `rpc.buttonActiveLabel` | The label to show on the button when the file you are currently editing is located in a Git repository. Set to `null` to disable | `View Repository` |
