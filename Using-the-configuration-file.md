@@ -87,8 +87,8 @@ To open the configuration file, use:
 -   `{LANG}` will be replaced with the uppercased language ID.
 
 #### **rpc.smallImage**
--   `{app_name}` will get replaced with NeoVim text.
--   `{app_version}` will be replaced with the installed version of NeoVim.
+-   `{app_name}` will get replaced with current application's name (NeoVim or Vim).
+-   `{app_version}` will be replaced with the installed version of NeoVim or Vim.
 
 #### **rpc.problemsText**
 -   `{count}` will be replaced by the respective amount of problems.
