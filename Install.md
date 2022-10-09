@@ -6,7 +6,7 @@
 -   [NeoVim](https://neovim.io/) - hyperextensible Vim-based text editor
 -   [coc.nvim](https://github.com/neoclide/coc.nvim) - Intellisense engine for Vim8 & Neovim
 
-You can choose NeoVim or Vim
+You can choose either NeoVim or Vim
 
 ### Install
 
